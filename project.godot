@@ -1,0 +1,22 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; but the contents can be understood and altered.
+
+config_version=5
+
+[application]
+
+config/name="Real Rome"
+config/description="Real Rome"
+run/main_scene="res://scenes/main/main.tscn"
+config/features=PackedStringArray("4.5", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+GameManager="*res://scripts/autoload/game_manager.gd"
+EventBus="*res://scripts/autoload/event_bus.gd"
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
